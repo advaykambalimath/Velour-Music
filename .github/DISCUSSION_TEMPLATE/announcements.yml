@@ -1,0 +1,21 @@
+title: "[Announcement] "
+labels: ["announcement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Official Velour Music announcement. Only repository maintainers should create posts in this category.
+
+  - type: textarea
+    id: announcement
+    attributes:
+      label: Announcement
+      description: State the update clearly and include any user-facing action that is required.
+    validations:
+      required: true
+
+  - type: input
+    id: effective-date
+    attributes:
+      label: Effective date
+      placeholder: "Example: July 14, 2026"

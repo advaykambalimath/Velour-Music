@@ -1,0 +1,29 @@
+changelog:
+  categories:
+    - title: User-facing changes
+      labels:
+        - enhancement
+        - accessibility
+        - playback
+        - lyrics
+        - queue
+        - library
+        - ui
+    - title: Fixes
+      labels:
+        - bug
+    - title: Documentation and policies
+      labels:
+        - documentation
+        - privacy
+        - security
+    - title: Other changes
+      labels:
+        - "*"
+  exclude:
+    labels:
+      - duplicate
+      - invalid
+      - wontfix
+    authors:
+      - dependabot

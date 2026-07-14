@@ -1,0 +1,61 @@
+title: "[Idea] "
+labels: ["idea"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ideas are welcome for discussion, but submission or voting does not promise implementation.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What user problem would this solve?
+      description: Explain the need before describing a specific solution.
+    validations:
+      required: true
+
+  - type: textarea
+    id: idea
+    attributes:
+      label: Proposed experience
+      description: Describe what the user would see or be able to do.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Playback
+        - Player design
+        - Lyrics
+        - Queue
+        - Discovery and recommendations
+        - Search
+        - Library and playlists
+        - Downloads
+        - Accessibility
+        - Privacy
+        - Documentation and support
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Add an authorized screenshot or example only when necessary to explain the idea.
+
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmation
+      options:
+        - label: I searched existing Ideas and Issues for a similar request.
+          required: true
+        - label: I understand that discussion or voting does not promise implementation.
+          required: true
+        - label: I have permission to share all included text and media.
+          required: true

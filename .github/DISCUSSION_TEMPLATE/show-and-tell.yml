@@ -1,0 +1,33 @@
+title: "[Show and tell] "
+labels: ["showcase"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Share an authorized Velour Music screenshot, listening setup, accessibility workflow, or personal use case. Do not upload app files, extracted resources, private account information, or media you do not have permission to share.
+
+  - type: textarea
+    id: showcase
+    attributes:
+      label: What would you like to share?
+      description: Describe the setup, workflow, or experience.
+    validations:
+      required: true
+
+  - type: textarea
+    id: media
+    attributes:
+      label: Screenshot or media
+      description: Attach only media you are authorized to publish. Remove personal information first.
+
+  - type: checkboxes
+    id: rights
+    attributes:
+      label: Rights and privacy
+      options:
+        - label: I have permission to publish everything included in this post.
+          required: true
+        - label: I removed private and identifying information.
+          required: true
+        - label: This post does not include an unauthorized build, extracted app resource, or source code.
+          required: true

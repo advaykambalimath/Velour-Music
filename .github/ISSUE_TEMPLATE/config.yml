@@ -1,0 +1,17 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions and troubleshooting
+    url: https://github.com/advaykambalimath/Velour-Music/discussions/categories/q-a
+    about: Ask for help or troubleshoot behavior that is not yet a confirmed reproducible bug.
+  - name: Ideas and feedback
+    url: https://github.com/advaykambalimath/Velour-Music/discussions/categories/ideas
+    about: Suggest an improvement or share product feedback in Discussions.
+  - name: Release and installation help
+    url: https://github.com/advaykambalimath/Velour-Music/discussions/categories/q-a
+    about: Ask about release downloads, checksums, signing requirements, or installation.
+  - name: Security vulnerability
+    url: https://github.com/advaykambalimath/Velour-Music/security/advisories/new
+    about: Report security issues privately. Never disclose a vulnerability in a public issue.
+  - name: Privacy information
+    url: https://github.com/advaykambalimath/Velour-Music/blob/main/PRIVACY.md
+    about: Read how information may be processed and how to raise a privacy question.

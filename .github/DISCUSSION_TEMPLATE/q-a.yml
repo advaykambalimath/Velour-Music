@@ -1,0 +1,62 @@
+title: "[Question] "
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use Q&A for help and troubleshooting that is not yet a confirmed reproducible bug. Do not post credentials, private account data, device identifiers, or security vulnerabilities.
+
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+      description: Describe what you are trying to do and where you became stuck.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Playback
+        - Full-screen player
+        - Lyrics
+        - Queue
+        - Home and recommendations
+        - New and discovery
+        - Search
+        - Library
+        - Downloads
+        - Album or playlist detail
+        - Artist detail
+        - Context menus and actions
+        - Navigation or layout
+        - Privacy or documentation
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: tried
+    attributes:
+      label: What have you already tried?
+      description: Include safe troubleshooting steps without posting private information.
+
+  - type: input
+    id: version
+    attributes:
+      label: App and iOS version
+      placeholder: "Example: Velour Music 1.0 (100), iOS 26.0"
+
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmation
+      options:
+        - label: I searched existing Discussions and Issues.
+          required: true
+        - label: I removed private and sensitive information.
+          required: true
+        - label: This is not a security vulnerability.
+          required: true

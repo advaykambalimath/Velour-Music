@@ -1,0 +1,129 @@
+name: Bug report
+description: Report a reproducible problem in Velour Music
+title: "[Bug] "
+labels: ["bug", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting a problem. Remove personal or sensitive information before submitting. Security issues must be reported privately through the Security tab.
+
+  - type: input
+    id: app-version
+    attributes:
+      label: Velour Music version
+      description: Enter the version or build number.
+      placeholder: "Example: 1.0 (100)"
+    validations:
+      required: true
+
+  - type: input
+    id: ios-version
+    attributes:
+      label: iOS version
+      placeholder: "Example: iOS 26.0"
+    validations:
+      required: true
+
+  - type: input
+    id: device
+    attributes:
+      label: Device
+      placeholder: "Example: iPhone 17 Pro"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Affected area
+      options:
+        - Playback
+        - Full-screen player
+        - Lyrics
+        - Queue
+        - Home and recommendations
+        - New and discovery
+        - Search
+        - Library
+        - Downloads
+        - Album or playlist detail
+        - Artist detail
+        - Context menus and actions
+        - Navigation or layout
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: Problem description
+      description: Explain what is wrong in a few clear sentences.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Provide a numbered sequence beginning from app launch when possible.
+      placeholder: |
+        1. Open Velour Music.
+        2. ...
+        3. ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+
+  - type: dropdown
+    id: frequency
+    attributes:
+      label: Frequency
+      options:
+        - Every time
+        - Often
+        - Sometimes
+        - Once
+        - Not sure
+    validations:
+      required: true
+
+  - type: textarea
+    id: media
+    attributes:
+      label: Screenshots or screen recording
+      description: Drag files here when useful. Remove personal information first.
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Additional information
+      description: Include network type, recent actions, or anything else that may help. Do not post passwords, credentials, private identifiers, or private account data.
+
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmation
+      options:
+        - label: I searched existing issues for the same problem.
+          required: true
+        - label: I removed personal and sensitive information from this report.
+          required: true
+        - label: This is not a security vulnerability.
+          required: true
+        - label: I agree to follow the repository Code of Conduct.
+          required: true

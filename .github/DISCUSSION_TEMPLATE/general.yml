@@ -1,0 +1,25 @@
+title: "[General] "
+labels: ["general"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this category for Velour Music conversation that does not fit Q&A, Ideas, or Show and tell. Bug reports belong in Issues and vulnerabilities must be reported privately.
+
+  - type: textarea
+    id: topic
+    attributes:
+      label: Topic
+      description: Start the conversation with enough context for others to participate.
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Community confirmation
+      options:
+        - label: I removed private or sensitive information.
+          required: true
+        - label: I agree to follow the Code of Conduct.
+          required: true

@@ -1,0 +1,62 @@
+name: Documentation report
+description: Report incorrect, unclear, outdated, or missing public documentation
+title: "[Docs] "
+labels: ["documentation", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form only for the public documentation in this repository. Do not submit application code, extracted resources, private information, or security vulnerabilities.
+
+  - type: dropdown
+    id: document
+    attributes:
+      label: Document
+      options:
+        - README
+        - Privacy Notice
+        - Support
+        - Bug Reporting
+        - Security Policy
+        - Discussions Guide
+        - Code of Conduct
+        - License or Trademarks
+        - Issue or Discussion Template
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: location
+    attributes:
+      label: Section or link
+      description: Identify the heading, file, or URL where the problem appears.
+      placeholder: "Example: PRIVACY.md → Network services and service providers"
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong or unclear?
+      description: Explain the documentation problem without including private information.
+    validations:
+      required: true
+
+  - type: textarea
+    id: correction
+    attributes:
+      label: Suggested correction
+      description: Describe the desired meaning. Do not paste copyrighted text from another source.
+
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmation
+      options:
+        - label: I searched existing issues for the same documentation problem.
+          required: true
+        - label: This report contains no credentials, private data, or security vulnerability.
+          required: true
+        - label: I have permission to provide any text or media included in this report.
+          required: true
